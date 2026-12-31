@@ -1,0 +1,9 @@
+{
+  "name": "Tapy Map",
+  "app_id": "",
+
+  "proxies": [{
+    "path": "/api",
+    "proxyUrl": "http://api.anonsus.com/api"
+  }]
+}

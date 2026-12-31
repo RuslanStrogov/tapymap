@@ -1,0 +1,21 @@
+import {Injectable, EventEmitter} from '@angular/core';
+
+/*
+ Generated class for the EmitterService provider.
+
+ See https://angular.io/docs/ts/latest/guide/dependency-injection.html
+ for more info on providers and Angular 2 DI.
+ */
+@Injectable()
+export class EmitterService {
+// Event store
+  private static _emitters: { [ID: string]: EventEmitter<any> } = {};
+  // Set a new event in the store with a given ID
+  // as key
+  static get(ID: string): EventEmitter<any> {
+    if (!this._emitters[ID])
+      this._emitters[ID] = new EventEmitter();
+    return this._emitters[ID];
+  }
+
+}

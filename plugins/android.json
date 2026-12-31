@@ -1,0 +1,43 @@
+{
+    "prepare_queue": {
+        "installed": [],
+        "uninstalled": []
+    },
+    "config_munge": {
+        "files": {}
+    },
+    "installed_plugins": {
+        "cordova-plugin-inappbrowser": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-wkwebview-engine": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "ionic-plugin-keyboard": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-splashscreen": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-whitelist": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-console": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-statusbar": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-device": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-googlemaps": {
+            "API_KEY_FOR_ANDROID": "AIzaSyDe2pnICTHVe7BUWwhlR94xgXsFDuLU5Qg",
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "com.googlemaps.ios": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        }
+    },
+    "dependent_plugins": {}
+}

@@ -1,0 +1,45 @@
+{
+    "prepare_queue": {
+        "installed": [],
+        "uninstalled": []
+    },
+    "config_munge": {
+        "files": {}
+    },
+    "installed_plugins": {
+        "com.googlemaps.ios": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-console": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-device": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-googlemaps": {
+            "API_KEY_FOR_IOS": "AIzaSyDe2pnICTHVe7BUWwhlR94xgXsFDuLU5Qg",
+            "NSLOCATIONWHENINUSEUSAGEDESCRIPTION": "Show your location on the map",
+            "NSLOCATIONALWAYSUSAGEDESCRIPTION": "Trace your location on the map",
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-inappbrowser": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-splashscreen": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-statusbar": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-whitelist": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "cordova-plugin-wkwebview-engine": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        },
+        "ionic-plugin-keyboard": {
+            "PACKAGE_NAME": "io.tapyapp.tapymap"
+        }
+    },
+    "dependent_plugins": {}
+}
